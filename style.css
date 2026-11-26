@@ -16,6 +16,13 @@ body{
     
 }
 
+#kimImage {
+    display: flex;
+    justify-content: right;
+    width: 20%;
+    height: 20%;
+}
+
 
 
 
@@ -37,6 +44,8 @@ body{
 #linkList{
     display: flex;
     flex-flow: column;
+    justify-content: space-between;
+    
 }
 
 #recept{
