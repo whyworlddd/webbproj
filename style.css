@@ -33,3 +33,13 @@ body{
     height: 30%;
     
 }
+
+#linkList{
+    display: flex;
+    flex-flow: column;
+}
+
+#recept{
+    display: flex;
+    flex-flow: row;
+}
