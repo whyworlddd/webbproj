@@ -18,7 +18,7 @@ body{
 
 #kimImage {
     display: flex;
-    justify-content: right;
+    justify-self: right;
     width: 20%;
     height: 20%;
 }
