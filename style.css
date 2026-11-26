@@ -16,11 +16,14 @@ body{
     
 }
 
+
+
 #kimImage {
     display: flex;
-    justify-self: right;
-    width: 20%;
-    height: 20%;
+    align-items: flex-start;
+    justify-content: flex-end;
+    width: 30%;
+    height: 30%;
 }
 
 
