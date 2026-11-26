@@ -1,0 +1,35 @@
+body{
+    background-color: #FF4848;
+    color: #FFEE55;
+}
+
+#Top {
+    background-color: #E4E2E2;
+    display: flex;
+    flex-flow: row;
+    color: black;
+
+    justify-self: left;
+    width: 30%;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    
+}
+
+
+
+
+
+#Toptext {
+    display: flex;
+    font-family:'Times New Roman', Times, serif;
+    flex-flow: column;
+    justify-self:flex-start;
+    font-size: 20px;
+}
+
+#koreaimage{
+    width: 30%;
+    height: 30%;
+    
+}
